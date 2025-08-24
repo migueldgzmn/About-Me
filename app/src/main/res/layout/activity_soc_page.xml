@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="@drawable/bg_fam"
+    tools:context=".SocPage">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/soc"
+            android:orientation="vertical">
+            <ImageView
+                android:layout_width="1290px"
+                android:layout_height="350px"
+                android:background="@drawable/etc"
+                android:layout_gravity="center"/>
+            <ImageView
+                android:layout_width="1090px"
+                android:layout_height="2767px"
+                android:layout_gravity="left"
+                android:layout_marginLeft="-60dp"
+                android:background="@drawable/socials"/>
+            <ImageButton
+                android:layout_width="761px"
+                android:id="@+id/fb"
+                android:layout_height="628px"
+                android:layout_gravity="right"
+                android:layout_marginRight="23dp"
+                android:layout_marginTop="-730dp"
+                android:background="@drawable/fb"/>
+            <ImageButton
+                android:layout_width="761px"
+                android:id="@+id/insta"
+                android:layout_height="628px"
+                android:layout_marginRight="23dp"
+                android:layout_gravity="right"
+                android:layout_marginTop="50dp"
+                android:background="@drawable/insta"/>
+            <ImageButton
+                android:layout_width="761px"
+                android:layout_height="628px"
+                android:id="@+id/x"
+                android:layout_gravity="right"
+                android:layout_marginRight="23dp"
+                android:layout_marginTop="60dp"
+                android:background="@drawable/x"/>
+
+        </LinearLayout>
+    </FrameLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

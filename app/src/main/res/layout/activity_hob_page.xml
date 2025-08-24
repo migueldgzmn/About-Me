@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/hob_bg"
+    android:fitsSystemWindows="true"
+    tools:context=".HobPage">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:id="@+id/hob_page"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="1378px"
+                android:layout_height="190px"
+                android:layout_gravity="center"
+                android:background="@drawable/bar4" />
+
+            <ImageView
+                android:layout_width="1609px"
+                android:layout_height="1311px"
+                android:layout_marginTop="-72dp"
+                android:background="@drawable/hob_bar"
+                android:layout_gravity="center"/>
+            <ImageView
+                android:layout_width="496px"
+                android:layout_marginTop="-75dp"
+                android:layout_marginLeft="-130dp"
+                android:layout_height="1134px"
+                android:layout_gravity="center"
+                android:background="@drawable/guitar"/>
+            <ImageView
+                android:layout_width="593px"
+                android:layout_height="1142px"
+                android:layout_marginTop="-327dp"
+                android:layout_marginRight="-145dp"
+                android:layout_gravity="center"
+                android:background="@drawable/watching"/>
+            <ImageView
+                android:layout_width="566px"
+                android:layout_height="1069px"
+                android:layout_gravity="center"
+                android:layout_marginTop="-308dp"
+                android:layout_marginRight="-13dp"
+                android:background="@drawable/games"/>
+            <ImageView
+                android:layout_width="292px"
+                android:layout_height="250px"
+                android:layout_gravity="right"
+                android:layout_marginTop="-12dp"
+                android:background="@drawable/earth"/>
+            <ImageView
+                android:layout_width="238px"
+                android:layout_height="623px"
+                android:layout_gravity="right"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/cross"/>
+
+            <ImageView
+                android:layout_width="1081px"
+                android:layout_height="992px"
+                android:layout_marginTop="-260dp"
+                android:layout_gravity="center"
+                android:layout_marginLeft="-40dp"
+                android:background="@drawable/pic" />
+        </LinearLayout>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/noise"/>
+    </FrameLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
